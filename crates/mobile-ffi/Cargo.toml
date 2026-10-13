@@ -1,0 +1,18 @@
+[package]
+name = "research-mobile-ffi"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[lib]
+name = "research_mobile"
+crate-type = ["cdylib", "rlib"]
+
+[dependencies]
+research-application.workspace = true
+research-transport.workspace = true
+research-interchange.workspace = true
+serde_json.workspace = true
+
+[dev-dependencies]
+research-domain.workspace = true

@@ -1,0 +1,18 @@
+[package]
+name = "research-desktop"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[lib]
+name = "research_desktop_lib"
+crate-type = ["staticlib", "cdylib", "rlib"]
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+
+[dependencies]
+tauri = { version = "2", features = [] }
+research-domain.workspace = true
+research-application.workspace = true
+research-interchange.workspace = true

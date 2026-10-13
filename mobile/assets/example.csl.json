@@ -1,0 +1,30 @@
+[
+  {
+    "id": "example-book",
+    "type": "book",
+    "title": "Example: Building a research practice",
+    "author": [{ "given": "Alex", "family": "Example" }],
+    "issued": { "date-parts": [[2026]] },
+    "publisher": "Fictional Example Press",
+    "abstract": "A fictional demonstration record. Replace this metadata with your own sources.",
+    "keyword": "example, methods"
+  },
+  {
+    "id": "example-article",
+    "type": "article-journal",
+    "title": "Example: Connecting evidence and ideas",
+    "author": [{ "given": "Sam", "family": "Example" }],
+    "issued": { "date-parts": [[2026, 10, 13]] },
+    "container-title": "Fictional Journal of Examples",
+    "volume": "1", "issue": "2", "page": "10-20",
+    "keyword": "example, to read"
+  },
+  {
+    "id": "example-report",
+    "type": "report",
+    "title": "Example: A practical research plan",
+    "author": [{ "literal": "Fictional Research Group" }],
+    "issued": { "date-parts": [[2025]] },
+    "keyword": "example, planning"
+  }
+]

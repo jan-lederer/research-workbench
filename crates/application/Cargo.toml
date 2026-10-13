@@ -1,0 +1,12 @@
+[package]
+name = "research-application"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+research-domain.workspace = true
+research-storage.workspace = true
+research-interchange.workspace = true
+serde.workspace = true
+serde_json.workspace = true
