@@ -81,3 +81,13 @@ Thumbs.db
 Desktop.ini
 
 # Commit Cargo.lock, package-lock.json, and mobile/pubspec.lock for reproducible builds.
+
+# Credentials and signing keys
+.signing/
+*.pem
+
+# Local files and build output
+.pocket-codex/
+local.properties
+*.apk
+*.aab
